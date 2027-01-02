@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.1](https://github.com/itslorant/mnb-exchange-rates/compare/v0.1.0...v0.1.1) (2027-01-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency fast-xml-parser to ^5.12.2 ([#35](https://github.com/itslorant/mnb-exchange-rates/issues/35)) ([db8c7c0](https://github.com/itslorant/mnb-exchange-rates/commit/db8c7c05a0c49186cf090576efe8dc4cadcbd8aa))
+
 ## 0.1.0 (2026-11-14)
 
 
